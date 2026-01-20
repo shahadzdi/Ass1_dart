@@ -84,6 +84,7 @@ void countLettersList(String str) {
   }
 }
 
+// another way
 void countLettersList2(String str) {
   // list of 26 zeros for counting 26 letters
   List<int> list = List.filled(26, 0);
